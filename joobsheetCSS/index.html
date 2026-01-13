@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif; 
+  background-color: #f0f0f0; 
+  color: #333;
+}
+
+
+body {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "sidebar1 article sidebar2"
+    "footer footer footer";
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+  min-height: 100vh;
+}
+
+
+header {
+  grid-area: header;
+  background-color: #4CAF50; 
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 20px; 
+}
+
+
+.sidebar1 {
+  grid-area: sidebar1;
+  background-color: #ddd;
+  padding: 5px;
+}
+
+
+article {
+  grid-area: article;
+  background-color: #fff;
+  padding: 15px;
+}
+
+article h2 {
+    text-align: center;
+}
+
+
+.sidebar2 {
+  grid-area: sidebar2;
+  background-color: #ddd;
+  padding: 15px;
+}
+
+
+footer {
+  grid-area: footer;
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+nav{
+    text-align: center;
+     font-size: 20px;
+}
+a {
+    text-decoration: none;
+    color: green;
+   
+}
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px auto ;
+    }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>Camilan</h1>
+    </header>
+
+    <aside class="sidebar1">
+        <nav>
+            <h1>Menu</h1>
+            <a href="index.html">Beranda</a><br>
+            <a href="produk.html">Produk</a><br>
+            <a href="profil.html">Profil</a>
+        </nav>
+    </aside>
+
+   <article>
+      <h2>Selamat Datang!</h2>
+      <img src="log.png" alt="Camilan" />
+      <p>Selamat datang di Toko Camilan Enak! Kami hadir untuk memberikan pengalaman ngemil yang lebih menyenangkan bagi Anda dan keluarga. Dengan berbagai pilihan camilan lezat, kami siap menemani setiap momen santai, belajar, maupun bekerja.</p>
+      <p>Kami menyediakan camilan dengan rasa yang beragam, mulai dari gurih, manis, hingga pedas. Semua produk kami dibuat dengan bahan berkualitas sehingga menghasilkan cita rasa yang autentik dan memuaskan. Cocok untuk segala suasana, baik saat sendirian maupun bersama teman-teman.</p>
+      <p>Selain kualitas rasa, kami juga mengutamakan kemasan yang praktis dan higienis. Dengan begitu, Anda dapat dengan mudah membawa camilan favorit ke mana saja, baik untuk bekal sekolah, bekerja, ataupun perjalanan jauh.</p>
+      <p>Jangan lewatkan juga promo spesial yang selalu kami hadirkan setiap minggunya. Dapatkan harga terbaik untuk camilan pilihan, dan nikmati pengalaman ngemil yang lebih hemat dan menyenangkan hanya di Toko Camilan Enak.</p>
+      
+      <p>Kunjungi halaman produk untuk melihat daftar lengkap camilan yang tersedia.</p>
+    </article>
+
+    <aside class="sidebar2">
+        <h2>Promo Spesial</h2>
+     <p>Dapatkan diskon hingga <b>50%</b> untuk camilan tertentu setiap akhir pekan! Promo ini berlaku untuk berbagai pilihan camilan favorit seperti keripik, kacang goreng, dan permen manis.</p>
+  
+  <p>Jangan lewatkan kesempatan untuk mencoba produk terbaru kami dengan harga yang lebih hemat. Setiap minggu, akan ada variasi promo berbeda agar Anda bisa menemukan camilan yang sesuai dengan selera.</p>
+  
+  <p>Selain diskon, kami juga memberikan paket bundling khusus untuk keluarga dan teman. Dengan membeli lebih banyak, Anda akan mendapatkan harga yang jauh lebih murah dan pastinya lebih puas.</p>
+  
+  <p>Buruan kunjungi halaman produk kami sekarang juga dan nikmati semua keuntungan dari promo spesial ini. Stok terbatas, jadi pastikan Anda tidak ketinggalan!</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2025 Copyright</p>
+    </footer>
+</body>
+</html>

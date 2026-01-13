@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Pembuat Web</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif; 
+      background-color: #f0f0f0; 
+      color: #333;
+      display: grid;
+      grid-template-areas:
+        "header header header"
+        "sidebar1 article sidebar2"
+        "footer footer footer";
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-template-rows: auto 1fr auto;
+      gap: 10px;
+      min-height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      background-color: #4CAF50; 
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 20px; 
+    }
+
+    .sidebar1 {
+      grid-area: sidebar1;
+      background-color: #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    article {
+      grid-area: article;
+      background-color: #fff;
+      padding: 20px;
+    }
+
+    article h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .sidebar2 {
+      grid-area: sidebar2;
+      background-color: #ddd;
+      padding: 15px;
+    }
+
+    footer {
+      grid-area: footer;
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+
+    nav {
+      font-size: 20px;
+    }
+
+    a {
+      text-decoration: none;
+      color: green;
+    }
+
+    img.profil {
+      max-width: 180px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 15px;
+    }
+
+    .info {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .medsos ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .medsos li {
+      background: #e0e0e0;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Profil Pembuat Web</h1>
+  </header>
+
+  <aside class="sidebar1">
+    <nav>
+      <h2>Menu</h2>
+      <a href="index.html">Beranda</a><br>
+      <a href="produk.html">Produk</a><br>
+      <a href="profil.html">Profil</a><br>
+      
+    </nav>
+  </aside>
+
+  <article>
+    <h2>Tentang Pembuat</h2>
+    <img src="k.png" alt="Foto Pembuat Web" class="profil">
+    <div class="info">
+      <h3>Nama: M. Kurnia Iqbal</h3>
+      <h3>Kelas: XI PPLG 2 </h3>
+     <h3>No Absen: 16</h3>
+    </div>
+
+  
+  </article>
+
+  <aside class="sidebar2">
+    <h2>Media Sosial</h2>
+    <div class="medsos">
+      <ul>
+        <a href="https://www.instagram.com/iqbalverse/"><li>Instagram</li></a>
+       <a href="https://wa.me/6288239300716"><li>WhatsApp</li></a>
+       <a href="https://github.com/kurniaiqball"><li>Github</li></a>
+       
+      </ul>
+    </div>
+  </aside>
+
+  <footer>
+    <p>&copy; 2025 Copyright</p>
+  </footer>
+
+</body>
+</html>

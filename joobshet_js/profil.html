@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Aku</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="script.js" defer></script>
+  <style>
+    /* Tambahan gaya khusus untuk halaman profil */
+    .profile-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 80vh;
+      text-align: center;
+      background: linear-gradient(135deg, #0077b6, #90e0ef);
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      padding: 40px;
+      color: white;
+      max-width: 600px;
+      margin: 50px auto;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .profile-container img {
+      width: 30%;
+      height: 30%;
+      border-radius: 10%;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-container img:hover {
+      transform: scale(1.1);
+    }
+
+    .profile-container h2 {
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+
+    .profile-container p {
+      margin: 8px 0;
+      line-height: 1.6;
+    }
+
+    .social-links a {
+      color: white;
+      font-size: 24px;
+      margin: 10px;
+      transition: color 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-links a:hover {
+      color: #caf0f8;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <button class="openbtn" onclick="toggleSidebar()">☰ Menu</button>
+    <h1>Profil Aku</h1>
+  </header>
+
+  <div id="mySidebar" class="sidebar">
+    <a href="index.html">🏠 Beranda</a>
+    <a href="timor.html">🌴 Pulau Timor</a>
+    <a href="about.html">ℹ️ About Pulau Timor</a>
+    <a href="galeri.html">📸 Galeri</a>
+    <a href="profil.html">👤 Profil Aku</a>
+  </div>
+
+  <div id="main">
+    <div class="profile-container">
+      <img src="iqbal.png" alt="Foto Profil">
+      <h2>M. Kurnia Iqbal</h2>
+      <p>Ini adalah halaman profile saya</p>
+      <p><strong>Motto:</strong> “Belajar, Berbagi, dan Berkarya Tanpa Henti.” </p>
+
+      <div class="social-links">
+  <a href="https://www.instagram.com/iqbalverse/" target="_blank" title="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://github.com/kurniaiqball" target="_blank" title="GitHub">
+    <i class="fab fa-github"></i>
+  </a>
+  <a href="mailto:kurniaiqbal339@gmail.com" title="Email">
+    <i class="fas fa-envelope"></i>
+  </a>
+</div>
+  <footer>
+    &copy; 2025 M. Kurnia Iqbal
+  </footer>
+</body>
+</html>

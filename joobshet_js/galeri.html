@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Pulau Timor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <button class="openbtn" onclick="toggleSidebar()">☰ Menu</button>
+    <h1>Galeri Pulau Timor</h1>
+  </header>
+
+  <div id="mySidebar" class="sidebar">
+    <a href="index.html">🏠 Beranda</a>
+    <a href="timor.html">🌴 Pulau Timor</a>
+    <a href="about.html">ℹ️ About Pulau Timor</a>
+    <a href="galeri.html">📸 Galeri</a>
+    <a href="profil.html">👤 Profil Aku</a>
+  </div>
+
+  <div id="main">
+    <h2>Keindahan Pulau Timor</h2>
+    <div class="gallery">
+      <img src="pantai.png" alt="gambar">
+      <img src="pantai2.png" alt="gambar">
+      <img src="pantai3.png" alt="gambar">
+      <img src="pantai4.png" alt="gambar">
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 M. Kurnia Iqbal
+  </footer>
+</body>
+</html>
